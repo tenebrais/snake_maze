@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6ef">
+  <title>Snake Maze · Simulator</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Snake Maze</span>
+      </div>
+      <span class="version">V5A Simulator</span>
+      <div class="status" id="status" role="status" data-state="working">
+        <span class="status-dot" aria-hidden="true"></span><span id="status-text">Loading maze</span>
+      </div>
+      <a class="source-link" href="/download" download>Download source</a>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="workspace" aria-labelledby="maze-heading">
+      <div class="section-header">
+        <h1 id="maze-heading">Maze workspace</h1>
+        <span class="maze-meta" id="maze-meta"></span>
+      </div>
+      <div class="workspace-card">
+        <div class="toolbar">
+          <label class="field" for="layout">
+            <span>Layout</span>
+            <select id="layout" class="control">
+              <option value="compact">Compact</option>
+              <option value="standard" selected>Standard</option>
+              <option value="large">Large</option>
+            </select>
+          </label>
+          <label class="field seed-field" for="seed">
+            <span>Seed</span>
+            <input id="seed" class="control" type="number" min="0" max="4294967295" step="1" value="42" required
+                   title="Enter a seed to recreate a maze">
+          </label>
+          <div class="toolbar-actions">
+            <button type="button" class="button button-secondary" id="generate" disabled>
+              <span class="generate-icon" aria-hidden="true">↻</span> Generate maze
+            </button>
+            <button type="button" class="button button-primary" id="run" disabled>
+              <span class="triangle" aria-hidden="true"></span> <span id="run-label">Run simulation</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="geometry-controls" aria-label="Snake and corridor geometry">
+          <label class="field" for="joints"><span>Number of joints</span>
+            <input id="joints" class="control" type="number" min="2" max="12" step="1" value="4" required>
+          </label>
+          <label class="field" for="corridor-width"><span>Corridor width (m)</span>
+            <input id="corridor-width" class="control" type="number" min="0.50" max="2.20" step="0.02" value="1.56" required>
+          </label>
+          <label class="contact-toggle"><input id="contact-enabled" type="checkbox" checked> Compliant wall contact (V5A)</label>
+          <label class="field" for="stiffness"><span>Muscle stiffness</span><input id="stiffness" class="control" type="number" min="1" max="100" step="1" value="35" required></label>
+          <label class="field" for="damping"><span>Muscle damping</span><input id="damping" class="control" type="number" min="0" max="2" step="0.01" value="0.08" required></label>
+          <label class="contact-toggle"><input id="stop-contact" type="checkbox"> Stop at first contact</label>
+          <div class="geometry-note" id="geometry-note">5 links · 8 neurons · 1.25 m centerline length</div>
+        </div>
+        <div class="maze-stage">
+          <canvas id="maze" role="img" aria-label="Maze layout and articulated snake position"></canvas>
+        </div>
+        <div class="legend" aria-label="Map legend">
+          <span><i class="swatch swatch-snake"></i>Snake</span>
+          <span><i class="swatch swatch-trail"></i>Path traveled</span>
+          <span><i class="swatch swatch-goal"></i>Goal</span>
+          <span><i class="swatch swatch-contact"></i>Wall reaction / overlap</span>
+          <div class="maze-caption" id="maze-caption" hidden><span id="maze-location"></span><span id="maze-mode"></span></div>
+        </div>
+
+        <div class="playback" aria-label="Simulation playback">
+          <button type="button" class="play-button" id="play" aria-label="Play simulation" disabled>
+            <span id="play-icon" class="triangle" aria-hidden="true"></span>
+          </button>
+          <div class="timeline">
+            <label for="timeline" class="sr-only">Simulation time</label>
+            <input id="timeline" type="range" min="0" max="1" step="0.005" value="0" disabled>
+            <div class="timeline-numbers"><span id="time-now">0.00 s</span><span id="time-total">—</span></div>
+          </div>
+          <label for="speed" class="sr-only">Playback speed</label>
+          <select class="control speed-control" id="speed" disabled>
+            <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
+            <option value="1">1×</option><option value="2">2×</option>
+            <option value="6" selected>6×</option><option value="12">12×</option>
+          </select>
+        </div>
+        <p id="run-message" class="run-message" hidden></p>
+      </div>
+
+      <dl class="metrics" aria-label="Simulation results">
+        <div class="metric"><dt>Goal time</dt><dd id="metric-goal">—</dd></div>
+        <div class="metric"><dt>Corridor traversals</dt><dd id="metric-traversals">—</dd></div>
+        <div class="metric"><dt>Wall reaction samples</dt><dd id="metric-contacts">—</dd></div>
+        <div class="metric"><dt>First wall contact</dt><dd id="metric-first-contact">—</dd></div>
+        <div class="metric"><dt>Minimum wall clearance</dt><dd id="metric-clearance">—</dd></div>
+        <div class="metric"><dt>Peak contact load (model units)</dt><dd id="metric-force">—</dd></div>
+        <div class="metric"><dt>Wall penetration checks failed</dt><dd id="metric-penetrations">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="scopes" aria-labelledby="scopes-heading">
+      <div class="section-header">
+        <h2 id="scopes-heading">Signal scopes</h2>
+      </div>
+      <div class="scope-stack">
+        <article class="scope-panel" data-signal="motor_drive">
+          <header class="scope-header">
+            <span class="scope-dot" aria-hidden="true"></span>
+            <select class="scope-select control" aria-label="First scope signal"></select>
+            <output class="scope-value">—</output>
+          </header>
+          <canvas class="scope-canvas" role="img" aria-label="First signal chart"></canvas>
+          <span class="scope-empty">Awaiting simulation</span>
+          <footer class="scope-tools">
+            <label class="window-field">
+              <span>Window</span>
+              <select class="control scope-window" aria-label="First scope time window">
+                <option value="auto" selected>Auto</option>
+                <option value="0.25">250 ms</option><option value="0.5">500 ms</option>
+                <option value="1">1 s</option><option value="2">2 s</option>
+                <option value="8">8 s</option><option value="20">20 s</option><option value="full">Full run</option>
+              </select>
+            </label>
+            <span class="scope-detail"></span>
+          </footer>
+        </article>
+        <article class="scope-panel" data-signal="joint_1">
+          <header class="scope-header">
+            <span class="scope-dot" aria-hidden="true"></span>
+            <select class="scope-select control" aria-label="Second scope signal"></select>
+            <output class="scope-value">—</output>
+          </header>
+          <canvas class="scope-canvas" role="img" aria-label="Second signal chart"></canvas>
+          <span class="scope-empty">Awaiting simulation</span>
+          <footer class="scope-tools">
+            <label class="window-field">
+              <span>Window</span>
+              <select class="control scope-window" aria-label="Second scope time window">
+                <option value="auto" selected>Auto</option>
+                <option value="0.25">250 ms</option><option value="0.5">500 ms</option>
+                <option value="1">1 s</option><option value="2">2 s</option>
+                <option value="8">8 s</option><option value="20">20 s</option><option value="full">Full run</option>
+              </select>
+            </label>
+            <span class="scope-detail"></span>
+          </footer>
+        </article>
+        <article class="scope-panel" data-signal="spike_rate">
+          <header class="scope-header">
+            <span class="scope-dot" aria-hidden="true"></span>
+            <select class="scope-select control" aria-label="Third scope signal"></select>
+            <output class="scope-value">—</output>
+          </header>
+          <canvas class="scope-canvas" role="img" aria-label="Third signal chart"></canvas>
+          <span class="scope-empty">Awaiting simulation</span>
+          <footer class="scope-tools">
+            <label class="window-field">
+              <span>Window</span>
+              <select class="control scope-window" aria-label="Third scope time window">
+                <option value="auto" selected>Auto</option>
+                <option value="0.25">250 ms</option><option value="0.5">500 ms</option>
+                <option value="1">1 s</option><option value="2">2 s</option>
+                <option value="8">8 s</option><option value="20">20 s</option><option value="full">Full run</option>
+              </select>
+            </label>
+            <span class="scope-detail"></span>
+          </footer>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

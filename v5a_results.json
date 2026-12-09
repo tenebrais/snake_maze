@@ -1,0 +1,1122 @@
+[
+  {
+    "goal_reached": false,
+    "route": [
+      "S",
+      "A"
+    ],
+    "traversals": 1,
+    "time_seconds": 12.801999999999817,
+    "minimum_body_wall_clearance_m": 4.097892845653095e-05,
+    "collision_steps": 0,
+    "geometry_checks": 775,
+    "persistent_bits": 90,
+    "transaction_latches": 17,
+    "delay_relays": 4,
+    "competitive_states": 5,
+    "network_cycles": 2,
+    "wta_events": 2,
+    "new_memory_bits": 5,
+    "max_loser_activation": 0.3901200585920757,
+    "controller_dt": 0.002,
+    "mechanical_dt": 0.02,
+    "neural_dt": 0.001,
+    "neural_time_excluding_warmup": 12.801999999998344,
+    "neural_metrics": {
+      "period_s": [
+        1.2402999999998565,
+        1.241999999999832,
+        1.2419999999998854,
+        1.2419999999998754,
+        1.2419999999998623,
+        1.2419999999997902,
+        1.2419999999997595,
+        1.2419999999995919,
+        1.2419999999996159,
+        1.2419999999993117,
+        1.2419999999993117,
+        1.2419999999993117
+      ],
+      "neighbor_onset_lag_s": [
+        0.22899999999997478,
+        0.2069999999999772,
+        0.2069999999999772,
+        0.20699999999993124,
+        0.20699999999996344,
+        0.20699999999988528,
+        0.20699999999988528,
+        0.20699999999988528,
+        0.20699999999988528,
+        0.20699999999988528,
+        0.20699999999988528
+      ],
+      "alternation_violations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "simultaneous_plateau_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spikes_per_complete_burst_min": 20,
+      "spikes_per_complete_burst_max": 23,
+      "joint_wave_min": [
+        -0.6941577461827376,
+        -0.6978348842802066,
+        -0.6623694359604654,
+        -0.6978675365502875,
+        -0.6623694359604654,
+        -0.6978744306130845,
+        -0.6623693668233285,
+        -0.6978556193325643,
+        -0.6623694359604649,
+        -0.6978111711038427,
+        -0.6623492067057772,
+        -0.6978348842802066
+      ],
+      "joint_wave_max": [
+        0.7321945449560895,
+        0.6623694359604654,
+        0.6978556193325643,
+        0.6623694359604649,
+        0.6978111711038427,
+        0.6623694359604654,
+        0.6978348842802066,
+        0.6623694359534781,
+        0.6978675365502875,
+        0.6623626449070298,
+        0.6978744306130845,
+        0.6623693668233285
+      ]
+    },
+    "total_spikes": 3265,
+    "total_burst_onsets": 163,
+    "steering_limit_rad": 0.6,
+    "joint_count": 12,
+    "corridor_width_m": 0.5,
+    "first_wall_contact": {
+      "t": 1.7720000000000014,
+      "current": "S",
+      "target": "A",
+      "mode": "Explore",
+      "position": [
+        0.030915230827170608,
+        0.00033631417033916215
+      ]
+    },
+    "stop_on_contact": false,
+    "goal_event_time": null,
+    "neural_clock_error": 1.4725998198628076e-12,
+    "decision_steps": 265,
+    "locomotion_steps": 508,
+    "decision_intervals": [
+      {
+        "address": "S",
+        "start": 0.0,
+        "end": 1.312000000000001,
+        "neural_elapsed": 1.3119999999999663,
+        "displacement": 0.0,
+        "drive_end": 0.0
+      },
+      {
+        "address": "A",
+        "start": 9.131999999999895,
+        "end": 10.441999999999867,
+        "neural_elapsed": 1.309999999999274,
+        "displacement": 0.09978880489159042,
+        "drive_end": 1.1708696258767689e-07
+      }
+    ],
+    "max_decision_displacement": 0.09978880489159042,
+    "max_decision_end_drive": 1.1708696258767689e-07,
+    "final_drive": 0.9999999999999029,
+    "final_run_latch": 1.0000000000000033,
+    "start_events": 2,
+    "stop_events": 1,
+    "final_goal_distance": 3.916684162032562,
+    "spikes_during_decisions": 590,
+    "contact_steps": 405,
+    "peak_contact_load": 278.4135125246795,
+    "mechanical_substeps": 794,
+    "contact_substeps": 425,
+    "rejected_steps": 20,
+    "self_overlap": {
+      "t": 12.801999999999817,
+      "links": [
+        0,
+        6
+      ]
+    },
+    "staging_length": 1.725,
+    "stiffness": 35.0,
+    "damping": 0.08,
+    "error": "Nonadjacent links touch; self-contact forces are not modeled in V5A."
+  },
+  {
+    "goal_reached": true,
+    "route": [
+      "S",
+      "A",
+      "I",
+      "H",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "traversals": 15,
+    "time_seconds": 167.78999999998382,
+    "minimum_body_wall_clearance_m": 0.0010636624875906137,
+    "collision_steps": 0,
+    "geometry_checks": 18892,
+    "persistent_bits": 90,
+    "transaction_latches": 17,
+    "delay_relays": 4,
+    "competitive_states": 5,
+    "network_cycles": 16,
+    "wta_events": 15,
+    "new_memory_bits": 39,
+    "max_loser_activation": 0.4060695275104709,
+    "controller_dt": 0.001,
+    "mechanical_dt": 0.01,
+    "neural_dt": 0.0005,
+    "neural_time_excluding_warmup": 167.78999999948823,
+    "neural_metrics": {
+      "period_s": [
+        1.224025547441537,
+        1.2239999999964013,
+        1.223999999996365,
+        1.2239999999962985
+      ],
+      "neighbor_onset_lag_s": [
+        0.22950000000109583,
+        0.20900000000099794,
+        0.20900000000099794
+      ],
+      "alternation_violations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "simultaneous_plateau_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spikes_per_complete_burst_min": 20,
+      "spikes_per_complete_burst_max": 24,
+      "joint_wave_min": [
+        -0.6964080649782988,
+        -0.7008212529017027,
+        -0.6629962999811249,
+        -0.7007585763355159
+      ],
+      "joint_wave_max": [
+        0.7467039988522642,
+        0.6629962999811249,
+        0.7008029968008539,
+        0.6629962999811249
+      ]
+    },
+    "total_spikes": 22597,
+    "total_burst_onsets": 1090,
+    "steering_limit_rad": 0.6,
+    "joint_count": 4,
+    "corridor_width_m": 1.1,
+    "first_wall_contact": {
+      "t": 99.71000000000925,
+      "current": "A",
+      "target": "B",
+      "mode": "Loop return",
+      "position": [
+        2.9501661127165724,
+        -0.07329474283679617
+      ]
+    },
+    "stop_on_contact": false,
+    "goal_event_time": 165.78999999998564,
+    "neural_clock_error": 4.955893473379547e-10,
+    "decision_steps": 4408,
+    "locomotion_steps": 14483,
+    "decision_intervals": [
+      {
+        "address": "S",
+        "start": 0.0,
+        "end": 1.309999999999994,
+        "neural_elapsed": 1.3099999999999112,
+        "displacement": 0.0,
+        "drive_end": 0.0
+      },
+      {
+        "address": "A",
+        "start": 10.439999999999815,
+        "end": 11.750000000000018,
+        "neural_elapsed": 1.310000000001601,
+        "displacement": 0.02928657428549569,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "I",
+        "start": 21.35000000000076,
+        "end": 22.660000000000505,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.03955897852240872,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "H",
+        "start": 32.12000000000194,
+        "end": 33.4300000000026,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.07520876345861993,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "F",
+        "start": 43.010000000000694,
+        "end": 44.32000000000136,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.05514727658261389,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "E",
+        "start": 53.78999999999947,
+        "end": 55.100000000000136,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.038746508392829324,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "D",
+        "start": 64.75999999999875,
+        "end": 66.06999999999758,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.04875977317501757,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "C",
+        "start": 75.41000000000236,
+        "end": 76.72000000000118,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.04659099844103327,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "B",
+        "start": 86.71000000000629,
+        "end": 88.02000000000511,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.06696295173621711,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "A",
+        "start": 97.30000000000986,
+        "end": 98.61000000000868,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.03011664059697414,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "B",
+        "start": 110.00000000001451,
+        "end": 111.31000000001333,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.05972938617696309,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "C",
+        "start": 120.61000000001809,
+        "end": 121.92000000001691,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.029922989283664693,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "D",
+        "start": 131.5200000000168,
+        "end": 132.83000000001562,
+        "neural_elapsed": 1.3099999999690226,
+        "displacement": 0.037596419181530304,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "E",
+        "start": 142.310000000007,
+        "end": 143.6200000000058,
+        "neural_elapsed": 1.3099999999690226,
+        "displacement": 0.07600458281750225,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "F",
+        "start": 153.43999999999687,
+        "end": 154.74999999999568,
+        "neural_elapsed": 1.3099999999690226,
+        "displacement": 0.06235648404767135,
+        "drive_end": 1.1747721701647203e-07
+      },
+      {
+        "address": "G",
+        "start": 164.47999999998683,
+        "end": 165.78999999998564,
+        "neural_elapsed": 1.3099999999690226,
+        "displacement": 0.0569578789758569,
+        "drive_end": 1.1747721701647203e-07
+      }
+    ],
+    "max_decision_displacement": 0.07600458281750225,
+    "max_decision_end_drive": 1.1747721701647203e-07,
+    "final_drive": 3.081537560340226e-19,
+    "final_run_latch": -1.0000000000000067,
+    "start_events": 15,
+    "stop_events": 15,
+    "final_goal_distance": 0.1822470879953897,
+    "spikes_during_decisions": 2729,
+    "contact_steps": 31,
+    "peak_contact_load": 2.939093087651037,
+    "mechanical_substeps": 18891,
+    "contact_substeps": 31,
+    "rejected_steps": 0,
+    "self_overlap": null,
+    "staging_length": 0.725,
+    "stiffness": 35.0,
+    "damping": 0.08,
+    "error": null
+  },
+  {
+    "goal_reached": true,
+    "route": [
+      "S",
+      "A",
+      "I",
+      "H",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "traversals": 15,
+    "time_seconds": 167.52200000000894,
+    "minimum_body_wall_clearance_m": 0.0012139761764085044,
+    "collision_steps": 0,
+    "geometry_checks": 9442,
+    "persistent_bits": 90,
+    "transaction_latches": 17,
+    "delay_relays": 4,
+    "competitive_states": 5,
+    "network_cycles": 16,
+    "wta_events": 15,
+    "new_memory_bits": 39,
+    "max_loser_activation": 0.4060695274364508,
+    "controller_dt": 0.002,
+    "mechanical_dt": 0.02,
+    "neural_dt": 0.001,
+    "neural_time_excluding_warmup": 167.52200000043584,
+    "neural_metrics": {
+      "period_s": [
+        1.2418731343315712,
+        1.2420000000032456,
+        1.2420000000032532,
+        1.2420000000032867
+      ],
+      "neighbor_onset_lag_s": [
+        0.22900000000109344,
+        0.2070000000009884,
+        0.2070000000009884
+      ],
+      "alternation_violations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "simultaneous_plateau_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spikes_per_complete_burst_min": 20,
+      "spikes_per_complete_burst_max": 23,
+      "joint_wave_min": [
+        -0.6941577461827376,
+        -0.6978348842802066,
+        -0.6623694359604654,
+        -0.6978675365502875
+      ],
+      "joint_wave_max": [
+        0.7321945449560895,
+        0.6623694359604654,
+        0.6978556193325643,
+        0.6623694359604654
+      ]
+    },
+    "total_spikes": 22236,
+    "total_burst_onsets": 1072,
+    "steering_limit_rad": 0.6,
+    "joint_count": 4,
+    "corridor_width_m": 1.1,
+    "first_wall_contact": {
+      "t": 99.40199999999992,
+      "current": "A",
+      "target": "B",
+      "mode": "Loop return",
+      "position": [
+        2.89474498954986,
+        0.04647641675086414
+      ]
+    },
+    "stop_on_contact": false,
+    "goal_event_time": 165.52200000000792,
+    "neural_clock_error": 4.268940756446682e-10,
+    "decision_steps": 2213,
+    "locomotion_steps": 7228,
+    "decision_intervals": [
+      {
+        "address": "S",
+        "start": 0.0,
+        "end": 1.312000000000001,
+        "neural_elapsed": 1.3119999999999663,
+        "displacement": 0.0,
+        "drive_end": 0.0
+      },
+      {
+        "address": "A",
+        "start": 10.451999999999867,
+        "end": 11.761999999999839,
+        "neural_elapsed": 1.309999999999274,
+        "displacement": 0.039911315358403796,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "I",
+        "start": 21.341999999999636,
+        "end": 22.651999999999838,
+        "neural_elapsed": 1.310000000001601,
+        "displacement": 0.07258290898384909,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "H",
+        "start": 31.93199999999964,
+        "end": 33.2419999999994,
+        "neural_elapsed": 1.309999999997185,
+        "displacement": 0.07621848956006286,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "F",
+        "start": 42.98200000000092,
+        "end": 44.29200000000067,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.052589168812797134,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "E",
+        "start": 53.69200000000214,
+        "end": 55.002000000001885,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.07757622664200009,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "D",
+        "start": 64.54200000000318,
+        "end": 65.85200000000384,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.02874829385878329,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "C",
+        "start": 75.25200000000197,
+        "end": 76.56200000000263,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.04702395246878341,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "B",
+        "start": 86.42200000000066,
+        "end": 87.73200000000132,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.04505853231461988,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "A",
+        "start": 97.19199999999944,
+        "end": 98.5020000000001,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.0775746153968062,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "B",
+        "start": 110.44199999999772,
+        "end": 111.75199999999838,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.03794890446888873,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "C",
+        "start": 121.09199999999652,
+        "end": 122.40199999999717,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.026884505035424815,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "D",
+        "start": 131.96199999999808,
+        "end": 133.27199999999692,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.0777023707648268,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "E",
+        "start": 142.51200000000165,
+        "end": 143.8220000000005,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.07779282974921198,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "F",
+        "start": 153.36200000000537,
+        "end": 154.6720000000042,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.027298546318208213,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "G",
+        "start": 164.21200000000908,
+        "end": 165.52200000000792,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.07670980454083148,
+        "drive_end": 1.1708696258767689e-07
+      }
+    ],
+    "max_decision_displacement": 0.07779282974921198,
+    "max_decision_end_drive": 1.1708696258767689e-07,
+    "final_drive": 3.0713008207322077e-19,
+    "final_run_latch": -1.0000000000000033,
+    "start_events": 15,
+    "stop_events": 15,
+    "final_goal_distance": 0.16248565962150718,
+    "spikes_during_decisions": 2691,
+    "contact_steps": 7,
+    "peak_contact_load": 1.4668195091823015,
+    "mechanical_substeps": 9441,
+    "contact_substeps": 7,
+    "rejected_steps": 0,
+    "self_overlap": null,
+    "staging_length": 0.725,
+    "stiffness": 35.0,
+    "damping": 0.08,
+    "error": null
+  },
+  {
+    "goal_reached": true,
+    "route": [
+      "S",
+      "A",
+      "I",
+      "H",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "traversals": 15,
+    "time_seconds": 168.50200000000945,
+    "minimum_body_wall_clearance_m": 0.26121475183813375,
+    "collision_steps": 0,
+    "geometry_checks": 9491,
+    "persistent_bits": 90,
+    "transaction_latches": 17,
+    "delay_relays": 4,
+    "competitive_states": 5,
+    "network_cycles": 16,
+    "wta_events": 15,
+    "new_memory_bits": 39,
+    "max_loser_activation": 0.4060695274364508,
+    "controller_dt": 0.002,
+    "mechanical_dt": 0.02,
+    "neural_dt": 0.001,
+    "neural_time_excluding_warmup": 168.50200000044052,
+    "neural_metrics": {
+      "period_s": [
+        1.241874074077307,
+        1.2420000000032658,
+        1.2420000000032732,
+        1.2420000000033067
+      ],
+      "neighbor_onset_lag_s": [
+        0.22900000000109344,
+        0.2070000000009884,
+        0.2070000000009884
+      ],
+      "alternation_violations": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "simultaneous_plateau_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spikes_per_complete_burst_min": 20,
+      "spikes_per_complete_burst_max": 23,
+      "joint_wave_min": [
+        -0.6941577461827376,
+        -0.6978348842802066,
+        -0.6623694359604654,
+        -0.6978675365502875
+      ],
+      "joint_wave_max": [
+        0.7321945449560895,
+        0.6623694359604654,
+        0.6978556193325643,
+        0.6623694359604654
+      ]
+    },
+    "total_spikes": 22366,
+    "total_burst_onsets": 1078,
+    "steering_limit_rad": 0.6,
+    "joint_count": 4,
+    "corridor_width_m": 1.56,
+    "first_wall_contact": null,
+    "stop_on_contact": false,
+    "goal_event_time": 166.50200000000842,
+    "neural_clock_error": 4.310720669309376e-10,
+    "decision_steps": 2213,
+    "locomotion_steps": 7277,
+    "decision_intervals": [
+      {
+        "address": "S",
+        "start": 0.0,
+        "end": 1.312000000000001,
+        "neural_elapsed": 1.3119999999999663,
+        "displacement": 0.0,
+        "drive_end": 0.0
+      },
+      {
+        "address": "A",
+        "start": 10.451999999999867,
+        "end": 11.761999999999839,
+        "neural_elapsed": 1.309999999999274,
+        "displacement": 0.039911315358403796,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "I",
+        "start": 21.341999999999636,
+        "end": 22.651999999999838,
+        "neural_elapsed": 1.310000000001601,
+        "displacement": 0.07258290898384909,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "H",
+        "start": 31.93199999999964,
+        "end": 33.2419999999994,
+        "neural_elapsed": 1.309999999997185,
+        "displacement": 0.07621848956006286,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "F",
+        "start": 42.98200000000092,
+        "end": 44.29200000000067,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.052589168812797134,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "E",
+        "start": 53.69200000000214,
+        "end": 55.002000000001885,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.07757622664200009,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "D",
+        "start": 64.54200000000318,
+        "end": 65.85200000000384,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.02874829385878329,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "C",
+        "start": 75.25200000000197,
+        "end": 76.56200000000263,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.04702395246878341,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "B",
+        "start": 86.42200000000066,
+        "end": 87.73200000000132,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.04505853231461988,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "A",
+        "start": 97.19199999999944,
+        "end": 98.5020000000001,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.0775746153968062,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "B",
+        "start": 110.50199999999771,
+        "end": 111.81199999999836,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.028161656127823956,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "C",
+        "start": 121.23199999999649,
+        "end": 122.54199999999715,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.05361379234540669,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "D",
+        "start": 132.10199999999816,
+        "end": 133.411999999997,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.05558752902860366,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "E",
+        "start": 142.71200000000175,
+        "end": 144.0220000000006,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.04286329894687234,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "F",
+        "start": 153.94200000000566,
+        "end": 155.2520000000045,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.03223651124134218,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "G",
+        "start": 165.19200000000959,
+        "end": 166.50200000000842,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.027206420732750574,
+        "drive_end": 1.1708696258767689e-07
+      }
+    ],
+    "max_decision_displacement": 0.07757622664200009,
+    "max_decision_end_drive": 1.1708696258767689e-07,
+    "final_drive": 3.0713008207322077e-19,
+    "final_run_latch": -1.0000000000000033,
+    "start_events": 15,
+    "stop_events": 15,
+    "final_goal_distance": 0.21307685189519424,
+    "spikes_during_decisions": 2687,
+    "contact_steps": 0,
+    "peak_contact_load": 0.0,
+    "mechanical_substeps": 9490,
+    "contact_substeps": 0,
+    "rejected_steps": 0,
+    "self_overlap": null,
+    "staging_length": 0.0,
+    "stiffness": 35.0,
+    "damping": 0.08,
+    "error": null
+  },
+  {
+    "goal_reached": false,
+    "route": [
+      "S",
+      "A",
+      "I",
+      "H",
+      "F",
+      "E",
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "traversals": 9,
+    "time_seconds": 84.42200000000169,
+    "minimum_body_wall_clearance_m": 0.0004962603181592473,
+    "collision_steps": 0,
+    "geometry_checks": 4888,
+    "persistent_bits": 90,
+    "transaction_latches": 17,
+    "delay_relays": 4,
+    "competitive_states": 5,
+    "network_cycles": 10,
+    "wta_events": 10,
+    "new_memory_bits": 35,
+    "max_loser_activation": 0.4060695274364508,
+    "controller_dt": 0.002,
+    "mechanical_dt": 0.02,
+    "neural_dt": 0.001,
+    "neural_time_excluding_warmup": 84.42200000003905,
+    "neural_metrics": {
+      "period_s": [
+        1.2417462686572118,
+        1.2420000000005202,
+        1.2420000000005356,
+        1.2420000000005615,
+        1.242000000000577,
+        1.2420000000005988,
+        1.242000000000529,
+        1.2420000000005453
+      ],
+      "neighbor_onset_lag_s": [
+        0.22899999999997478,
+        0.2069999999999772,
+        0.2069999999999772,
+        0.2069999999999772,
+        0.20699999999998564,
+        0.20699999999994212,
+        0.20699999999988528
+      ],
+      "alternation_violations": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "simultaneous_plateau_fraction": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "spikes_per_complete_burst_min": 20,
+      "spikes_per_complete_burst_max": 23,
+      "joint_wave_min": [
+        -0.6941577461827376,
+        -0.6978348842802066,
+        -0.6623694359604654,
+        -0.6978675365502875,
+        -0.6623694359604654,
+        -0.6978744306130845,
+        -0.6623694359604654,
+        -0.6978556193325643
+      ],
+      "joint_wave_max": [
+        0.7321945449560895,
+        0.6623694359604654,
+        0.6978556193325643,
+        0.6623694359604654,
+        0.6978111711038427,
+        0.6623694359604654,
+        0.6978348842802066,
+        0.6623694359604654
+      ]
+    },
+    "total_spikes": 21425,
+    "total_burst_onsets": 1052,
+    "steering_limit_rad": 0.6,
+    "joint_count": 8,
+    "corridor_width_m": 1.56,
+    "first_wall_contact": {
+      "t": 27.631999999999763,
+      "current": "H",
+      "target": null,
+      "mode": "Capture",
+      "position": [
+        3.0046896277355404,
+        5.809479739189616
+      ]
+    },
+    "stop_on_contact": false,
+    "goal_event_time": null,
+    "neural_clock_error": 3.736033704626607e-11,
+    "decision_steps": 1321,
+    "locomotion_steps": 3565,
+    "decision_intervals": [
+      {
+        "address": "S",
+        "start": 0.0,
+        "end": 1.312000000000001,
+        "neural_elapsed": 1.3119999999999663,
+        "displacement": 0.0,
+        "drive_end": 0.0
+      },
+      {
+        "address": "A",
+        "start": 9.191999999999894,
+        "end": 10.501999999999866,
+        "neural_elapsed": 1.309999999999274,
+        "displacement": 0.08011417232540904,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "I",
+        "start": 18.681999999999693,
+        "end": 19.991999999999894,
+        "neural_elapsed": 1.310000000001601,
+        "displacement": 0.050914578389868494,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "H",
+        "start": 27.431999999999736,
+        "end": 28.741999999999937,
+        "neural_elapsed": 1.310000000001601,
+        "displacement": 0.03185535834280651,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "F",
+        "start": 36.62200000000059,
+        "end": 37.932000000000336,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.059229486091473105,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "E",
+        "start": 45.3720000000015,
+        "end": 46.682000000001246,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.029081762204914582,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "D",
+        "start": 54.88200000000253,
+        "end": 56.192000000002274,
+        "neural_elapsed": 1.309999999996947,
+        "displacement": 0.06686665413359683,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "C",
+        "start": 63.51200000000342,
+        "end": 64.82200000000375,
+        "neural_elapsed": 1.3100000000027805,
+        "displacement": 0.03602786891229159,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "B",
+        "start": 72.6620000000022,
+        "end": 73.97200000000285,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.05541860352274225,
+        "drive_end": 1.1708696258767689e-07
+      },
+      {
+        "address": "A",
+        "start": 81.39200000000137,
+        "end": 82.70200000000203,
+        "neural_elapsed": 1.310000000006255,
+        "displacement": 0.0517103004817115,
+        "drive_end": 1.1708696258767689e-07
+      }
+    ],
+    "max_decision_displacement": 0.08011417232540904,
+    "max_decision_end_drive": 1.1708696258767689e-07,
+    "final_drive": 0.9999999995052735,
+    "final_run_latch": 1.0000000000000033,
+    "start_events": 10,
+    "stop_events": 9,
+    "final_goal_distance": 4.379720218911361,
+    "spikes_during_decisions": 3166,
+    "contact_steps": 215,
+    "peak_contact_load": 1.1732921056942913,
+    "mechanical_substeps": 4887,
+    "contact_substeps": 215,
+    "rejected_steps": 0,
+    "self_overlap": {
+      "t": 84.42200000000169,
+      "links": [
+        0,
+        8
+      ]
+    },
+    "staging_length": 1.225,
+    "stiffness": 35.0,
+    "damping": 0.08,
+    "error": "Nonadjacent links touch; self-contact forces are not modeled in V5A."
+  }
+]
