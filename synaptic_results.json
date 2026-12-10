@@ -1,0 +1,1069 @@
+{
+  "graph": {
+    "compact-0": {
+      "route": [
+        "S",
+        "A",
+        "E",
+        "I",
+        "J",
+        "K",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 6,
+      "bound": 22,
+      "tags": 0,
+      "memory_bits": 12
+    },
+    "compact-1": {
+      "route": [
+        "S",
+        "A",
+        "E",
+        "J",
+        "K",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 5,
+      "bound": 24,
+      "tags": 0,
+      "memory_bits": 10
+    },
+    "compact-2": {
+      "route": [
+        "S",
+        "A",
+        "E",
+        "I",
+        "J",
+        "K",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 6,
+      "bound": 24,
+      "tags": 0,
+      "memory_bits": 12
+    },
+    "standard-0": {
+      "route": [
+        "S",
+        "A",
+        "F",
+        "L",
+        "M",
+        "H",
+        "I",
+        "J",
+        "I",
+        "H",
+        "B",
+        "C",
+        "D",
+        "C",
+        "B",
+        "A",
+        "B",
+        "H",
+        "M",
+        "L",
+        "K",
+        "P",
+        "Q",
+        "R",
+        "T",
+        "N",
+        "O",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 27,
+      "bound": 40,
+      "tags": 0,
+      "memory_bits": 38
+    },
+    "standard-1": {
+      "route": [
+        "S",
+        "A",
+        "F",
+        "L",
+        "Q",
+        "L",
+        "K",
+        "P",
+        "K",
+        "L",
+        "F",
+        "H",
+        "M",
+        "R",
+        "T",
+        "N",
+        "I",
+        "J",
+        "O",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 19,
+      "bound": 42,
+      "tags": 0,
+      "memory_bits": 30
+    },
+    "standard-2": {
+      "route": [
+        "S",
+        "A",
+        "F",
+        "E",
+        "K",
+        "P",
+        "K",
+        "L",
+        "Q",
+        "R",
+        "T",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 11,
+      "bound": 42,
+      "tags": 0,
+      "memory_bits": 20
+    },
+    "large-0": {
+      "route": [
+        "S",
+        "A",
+        "H",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "Y",
+        "AD",
+        "Y",
+        "X",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 12,
+      "bound": 60,
+      "tags": 0,
+      "memory_bits": 22
+    },
+    "large-1": {
+      "route": [
+        "S",
+        "A",
+        "H",
+        "N",
+        "M",
+        "T",
+        "Z",
+        "T",
+        "U",
+        "AA",
+        "AB",
+        "AA",
+        "U",
+        "V",
+        "W",
+        "V",
+        "U",
+        "T",
+        "M",
+        "N",
+        "H",
+        "I",
+        "O",
+        "P",
+        "O",
+        "I",
+        "H",
+        "F",
+        "H",
+        "A",
+        "B",
+        "C",
+        "J",
+        "C",
+        "D",
+        "K",
+        "Q",
+        "K",
+        "D",
+        "E",
+        "L",
+        "R",
+        "Y",
+        "X",
+        "AC",
+        "AD",
+        "AC",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 47,
+      "bound": 58,
+      "tags": 0,
+      "memory_bits": 58
+    },
+    "large-2": {
+      "route": [
+        "S",
+        "A",
+        "H",
+        "N",
+        "U",
+        "N",
+        "O",
+        "V",
+        "AB",
+        "AA",
+        "Z",
+        "T",
+        "M",
+        "N",
+        "M",
+        "T",
+        "Z",
+        "AA",
+        "AB",
+        "V",
+        "O",
+        "P",
+        "Q",
+        "X",
+        "AC",
+        "AD",
+        "AC",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 27,
+      "bound": 64,
+      "tags": 0,
+      "memory_bits": 36
+    },
+    "fixture": {
+      "route": [
+        "S",
+        "A",
+        "I",
+        "H",
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "goal": true,
+      "exhausted": false,
+      "traversals": 15,
+      "bound": 20,
+      "tags": 0,
+      "memory_bits": 20
+    },
+    "no_goal": {
+      "route": [
+        "S",
+        "A",
+        "I",
+        "H",
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "F",
+        "H",
+        "I",
+        "A",
+        "S"
+      ],
+      "goal": false,
+      "exhausted": true,
+      "traversals": 20,
+      "bound": 20,
+      "tags": 0,
+      "memory_bits": 20
+    }
+  },
+  "physical": [
+    {
+      "goal_reached": true,
+      "route": [
+        "S",
+        "A",
+        "I",
+        "H",
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "traversals": 15,
+      "time_seconds": 183.28000000000964,
+      "minimum_body_wall_clearance_m": 0.10732470642698654,
+      "collision_steps": 0,
+      "geometry_checks": 11021,
+      "persistent_bits": 90,
+      "transaction_latches": 3,
+      "delay_relays": 0,
+      "competitive_states": 5,
+      "network_cycles": 16,
+      "wta_events": 15,
+      "new_memory_bits": 39,
+      "max_loser_activation": 1.0123457810032329e-81,
+      "controller_dt": 0.0005,
+      "mechanical_dt": 0.02,
+      "neural_dt": 0.001,
+      "neural_time_excluding_warmup": 183.28000000051108,
+      "neural_metrics": {
+        "period_s": [
+          1.2418843537449498,
+          1.2420000000034848,
+          1.2420000000034916,
+          1.2420000000035236
+        ],
+        "neighbor_onset_lag_s": [
+          0.22900000000109344,
+          0.2070000000009884,
+          0.2070000000009884
+        ],
+        "alternation_violations": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "simultaneous_plateau_fraction": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spikes_per_complete_burst_min": 20,
+        "spikes_per_complete_burst_max": 23,
+        "joint_wave_min": [
+          -0.6941577461827376,
+          -0.6978348842802066,
+          -0.6623694359604654,
+          -0.6978675365502875
+        ],
+        "joint_wave_max": [
+          0.7321945449560895,
+          0.6623694359604654,
+          0.6978556193325643,
+          0.6623694359604654
+        ]
+      },
+      "total_spikes": 24341,
+      "total_burst_onsets": 1174,
+      "steering_limit_rad": 0.6,
+      "joint_count": 4,
+      "corridor_width_m": 1.56,
+      "first_wall_contact": null,
+      "stop_on_contact": false,
+      "goal_event_time": 181.2800000000086,
+      "neural_clock_error": 5.014442194806179e-10,
+      "decision_steps": 3812,
+      "locomotion_steps": 7208,
+      "decision_intervals": [
+        {
+          "address": "S",
+          "start": 0.0,
+          "end": 2.3199999999999945,
+          "neural_elapsed": 2.3199999999998555,
+          "displacement": 0.0,
+          "drive_end": 0.0
+        },
+        {
+          "address": "A",
+          "start": 11.059999999999846,
+          "end": 13.379999999999797,
+          "neural_elapsed": 2.319999999998714,
+          "displacement": 0.04292172153528018,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "I",
+          "start": 22.899999999999594,
+          "end": 25.219999999999956,
+          "neural_elapsed": 2.3200000000028353,
+          "displacement": 0.03409484129708055,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "H",
+          "start": 34.600000000000215,
+          "end": 36.91999999999975,
+          "neural_elapsed": 2.319999999994593,
+          "displacement": 0.05673741121265667,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "F",
+          "start": 46.68000000000128,
+          "end": 49.00000000000082,
+          "neural_elapsed": 2.319999999994593,
+          "displacement": 0.0455473217795815,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "E",
+          "start": 58.320000000002274,
+          "end": 60.64000000000181,
+          "neural_elapsed": 2.319999999994593,
+          "displacement": 0.0302937820460408,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "D",
+          "start": 70.32000000000107,
+          "end": 72.64000000000226,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.05615410784142932,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "C",
+          "start": 81.94000000000041,
+          "end": 84.2600000000016,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.02775939509211516,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "B",
+          "start": 93.93999999999967,
+          "end": 96.26000000000086,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.061508032335640235,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "A",
+          "start": 105.53999999999901,
+          "end": 107.8600000000002,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.02765342185257947,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "B",
+          "start": 119.79999999999782,
+          "end": 122.11999999999901,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.030115454570962645,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "C",
+          "start": 131.49999999999963,
+          "end": 133.81999999999752,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.05103378747456998,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "D",
+          "start": 143.3400000000024,
+          "end": 145.66000000000028,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.041275395191774485,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "E",
+          "start": 155.04000000000508,
+          "end": 157.36000000000297,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.06463419795731264,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "F",
+          "start": 166.92000000000786,
+          "end": 169.24000000000575,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.045443160956860594,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "G",
+          "start": 178.96000000001072,
+          "end": 181.2800000000086,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.047280963464139195,
+          "drive_end": 1.6596232752607192e-13
+        }
+      ],
+      "max_decision_displacement": 0.06463419795731264,
+      "max_decision_end_drive": 1.6596232752607192e-13,
+      "final_drive": 4.353347473334309e-25,
+      "final_run_latch": -1.0000000000000033,
+      "start_events": 15,
+      "stop_events": 15,
+      "final_goal_distance": 0.19271039073334106,
+      "spikes_during_decisions": 4805,
+      "contact_steps": 0,
+      "peak_contact_load": 0.0,
+      "mechanical_substeps": 11020,
+      "contact_substeps": 0,
+      "rejected_steps": 0,
+      "self_overlap": null,
+      "staging_length": 0.0,
+      "stiffness": 35.0,
+      "damping": 0.08,
+      "memory_model": "three-factor synaptic corridor memory",
+      "eligibility_states": 40,
+      "plastic_synapses": 40,
+      "action_neurons": 5,
+      "action_spikes": 143,
+      "transaction_sequencer": "timed event windows",
+      "pending_tags": 0,
+      "error": null
+    },
+    {
+      "goal_reached": true,
+      "route": [
+        "S",
+        "A",
+        "I",
+        "H",
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "traversals": 15,
+      "time_seconds": 183.28000000000964,
+      "minimum_body_wall_clearance_m": 0.0011306089157316346,
+      "collision_steps": 0,
+      "geometry_checks": 11021,
+      "persistent_bits": 90,
+      "transaction_latches": 3,
+      "delay_relays": 0,
+      "competitive_states": 5,
+      "network_cycles": 16,
+      "wta_events": 15,
+      "new_memory_bits": 39,
+      "max_loser_activation": 1.0123457810032329e-81,
+      "controller_dt": 0.0005,
+      "mechanical_dt": 0.02,
+      "neural_dt": 0.001,
+      "neural_time_excluding_warmup": 183.28000000051108,
+      "neural_metrics": {
+        "period_s": [
+          1.2418843537449498,
+          1.2420000000034848,
+          1.2420000000034916,
+          1.2420000000035236
+        ],
+        "neighbor_onset_lag_s": [
+          0.22900000000109344,
+          0.2070000000009884,
+          0.2070000000009884
+        ],
+        "alternation_violations": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "simultaneous_plateau_fraction": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spikes_per_complete_burst_min": 20,
+        "spikes_per_complete_burst_max": 23,
+        "joint_wave_min": [
+          -0.6941577461827376,
+          -0.6978348842802066,
+          -0.6623694359604654,
+          -0.6978675365502875
+        ],
+        "joint_wave_max": [
+          0.7321945449560895,
+          0.6623694359604654,
+          0.6978556193325643,
+          0.6623694359604654
+        ]
+      },
+      "total_spikes": 24341,
+      "total_burst_onsets": 1174,
+      "steering_limit_rad": 0.6,
+      "joint_count": 4,
+      "corridor_width_m": 1.1,
+      "first_wall_contact": {
+        "t": 108.78000000000002,
+        "current": "A",
+        "target": "B",
+        "mode": "Loop return",
+        "position": [
+          2.9431151391916774,
+          -0.05603515617851434
+        ]
+      },
+      "stop_on_contact": false,
+      "goal_event_time": 181.2800000000086,
+      "neural_clock_error": 5.014442194806179e-10,
+      "decision_steps": 3812,
+      "locomotion_steps": 7208,
+      "decision_intervals": [
+        {
+          "address": "S",
+          "start": 0.0,
+          "end": 2.3199999999999945,
+          "neural_elapsed": 2.3199999999998555,
+          "displacement": 0.0,
+          "drive_end": 0.0
+        },
+        {
+          "address": "A",
+          "start": 11.059999999999846,
+          "end": 13.379999999999797,
+          "neural_elapsed": 2.319999999998714,
+          "displacement": 0.04292172153528018,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "I",
+          "start": 22.899999999999594,
+          "end": 25.219999999999956,
+          "neural_elapsed": 2.3200000000028353,
+          "displacement": 0.03409484129708055,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "H",
+          "start": 34.600000000000215,
+          "end": 36.91999999999975,
+          "neural_elapsed": 2.319999999994593,
+          "displacement": 0.05673741121265667,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "F",
+          "start": 46.68000000000128,
+          "end": 49.00000000000082,
+          "neural_elapsed": 2.319999999994593,
+          "displacement": 0.0455473217795815,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "E",
+          "start": 58.320000000002274,
+          "end": 60.64000000000181,
+          "neural_elapsed": 2.319999999994593,
+          "displacement": 0.0302937820460408,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "D",
+          "start": 70.32000000000107,
+          "end": 72.64000000000226,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.05615410784142932,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "C",
+          "start": 81.94000000000041,
+          "end": 84.2600000000016,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.02775939509211516,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "B",
+          "start": 93.93999999999967,
+          "end": 96.26000000000086,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.061508032335640235,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "A",
+          "start": 105.53999999999901,
+          "end": 107.8600000000002,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.02765342185257947,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "B",
+          "start": 119.75999999999783,
+          "end": 122.07999999999902,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.03728128190451198,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "C",
+          "start": 131.4599999999996,
+          "end": 133.7799999999975,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.06047723821816762,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "D",
+          "start": 143.32000000000238,
+          "end": 145.64000000000027,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.04597375754993251,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "E",
+          "start": 155.02000000000507,
+          "end": 157.34000000000296,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.06884143227719973,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "F",
+          "start": 166.90000000000785,
+          "end": 169.22000000000574,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.050327232898356916,
+          "drive_end": 1.6596232752607192e-13
+        },
+        {
+          "address": "G",
+          "start": 178.96000000001072,
+          "end": 181.2800000000086,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.047264649315566086,
+          "drive_end": 1.6596232752607192e-13
+        }
+      ],
+      "max_decision_displacement": 0.06884143227719973,
+      "max_decision_end_drive": 1.6596232752607192e-13,
+      "final_drive": 4.353347473334309e-25,
+      "final_run_latch": -1.0000000000000033,
+      "start_events": 15,
+      "stop_events": 15,
+      "final_goal_distance": 0.18974662738611123,
+      "spikes_during_decisions": 4804,
+      "contact_steps": 27,
+      "peak_contact_load": 3.5296163667030105,
+      "mechanical_substeps": 11020,
+      "contact_substeps": 27,
+      "rejected_steps": 0,
+      "self_overlap": null,
+      "staging_length": 0.725,
+      "stiffness": 35.0,
+      "damping": 0.08,
+      "memory_model": "three-factor synaptic corridor memory",
+      "eligibility_states": 40,
+      "plastic_synapses": 40,
+      "action_neurons": 5,
+      "action_spikes": 143,
+      "transaction_sequencer": "timed event windows",
+      "pending_tags": 0,
+      "error": null
+    },
+    {
+      "goal_reached": true,
+      "route": [
+        "S",
+        "A",
+        "I",
+        "H",
+        "F",
+        "E",
+        "D",
+        "C",
+        "B",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "traversals": 15,
+      "time_seconds": 184.2399999999774,
+      "minimum_body_wall_clearance_m": 0.0010500329923775475,
+      "collision_steps": 0,
+      "geometry_checks": 18425,
+      "persistent_bits": 90,
+      "transaction_latches": 3,
+      "delay_relays": 0,
+      "competitive_states": 5,
+      "network_cycles": 16,
+      "wta_events": 15,
+      "new_memory_bits": 39,
+      "max_loser_activation": 8.288386236560005e-82,
+      "controller_dt": 0.00025,
+      "mechanical_dt": 0.01,
+      "neural_dt": 0.0005,
+      "neural_time_excluding_warmup": 184.23999999909924,
+      "neural_metrics": {
+        "period_s": [
+          1.2240233333274286,
+          1.2239999999940199,
+          1.223999999993987,
+          1.2239999999940663
+        ],
+        "neighbor_onset_lag_s": [
+          0.22950000000109583,
+          0.20900000000099794,
+          0.20900000000099794
+        ],
+        "alternation_violations": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "simultaneous_plateau_fraction": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "spikes_per_complete_burst_min": 20,
+        "spikes_per_complete_burst_max": 24,
+        "joint_wave_min": [
+          -0.6964080649782988,
+          -0.7008212529017027,
+          -0.6629962999811249,
+          -0.7007585763355159
+        ],
+        "joint_wave_max": [
+          0.7467039988522642,
+          0.6629962999811249,
+          0.7008029968008539,
+          0.6629962999811249
+        ]
+      },
+      "total_spikes": 24827,
+      "total_burst_onsets": 1197,
+      "steering_limit_rad": 0.6,
+      "joint_count": 4,
+      "corridor_width_m": 1.1,
+      "first_wall_contact": {
+        "t": 38.040000000001,
+        "current": "H",
+        "target": "F",
+        "mode": "Explore",
+        "position": [
+          3.0292069982467527,
+          6.0132811869119305
+        ]
+      },
+      "stop_on_contact": false,
+      "goal_event_time": 182.23999999997923,
+      "neural_clock_error": 8.78173977980623e-10,
+      "decision_steps": 3912,
+      "locomotion_steps": 14512,
+      "decision_intervals": [
+        {
+          "address": "S",
+          "start": 0.0,
+          "end": 2.3199999999999945,
+          "neural_elapsed": 2.319999999999942,
+          "displacement": 0.0,
+          "drive_end": 0.0
+        },
+        {
+          "address": "A",
+          "start": 11.069999999999808,
+          "end": 13.389999999999759,
+          "neural_elapsed": 2.3200000000028353,
+          "displacement": 0.029541655919822874,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "I",
+          "start": 23.190000000000826,
+          "end": 25.510000000001188,
+          "neural_elapsed": 2.319999999994593,
+          "displacement": 0.03818141065867255,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "H",
+          "start": 34.900000000001626,
+          "end": 37.220000000001164,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.027774206169790334,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "F",
+          "start": 47.009999999999216,
+          "end": 49.329999999998755,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.048962069531481064,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "E",
+          "start": 58.729999999996885,
+          "end": 61.04999999999642,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.03065240868924636,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "D",
+          "start": 70.83999999999934,
+          "end": 73.16000000000052,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.057722769485071025,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "C",
+          "start": 82.56000000000533,
+          "end": 84.88000000000652,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.037003745245836855,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "B",
+          "start": 94.48000000001143,
+          "end": 96.80000000001262,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.06808140284111332,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "A",
+          "start": 106.21000000001743,
+          "end": 108.53000000001862,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.07609734556558252,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "B",
+          "start": 120.28000000002463,
+          "end": 122.60000000002582,
+          "neural_elapsed": 2.3200000000110776,
+          "displacement": 0.07615392963001993,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "C",
+          "start": 132.01000000002492,
+          "end": 134.3300000000228,
+          "neural_elapsed": 2.3199999999451393,
+          "displacement": 0.06448780822047483,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "D",
+          "start": 143.88000000001412,
+          "end": 146.200000000012,
+          "neural_elapsed": 2.3199999999451393,
+          "displacement": 0.03026717598677074,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "E",
+          "start": 155.5700000000035,
+          "end": 157.89000000000138,
+          "neural_elapsed": 2.3199999999451393,
+          "displacement": 0.04281477640925821,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "F",
+          "start": 167.7699999999924,
+          "end": 170.08999999999028,
+          "neural_elapsed": 2.3199999999451393,
+          "displacement": 0.03394761533632497,
+          "drive_end": 1.6651548504164974e-13
+        },
+        {
+          "address": "G",
+          "start": 179.91999999998134,
+          "end": 182.23999999997923,
+          "neural_elapsed": 2.3199999999451393,
+          "displacement": 0.02915197977160303,
+          "drive_end": 1.6651548504164974e-13
+        }
+      ],
+      "max_decision_displacement": 0.07615392963001993,
+      "max_decision_end_drive": 1.6651548504164974e-13,
+      "final_drive": 4.367857313662502e-25,
+      "final_run_latch": -1.0000000000000067,
+      "start_events": 15,
+      "stop_events": 15,
+      "final_goal_distance": 0.21007474703131004,
+      "spikes_during_decisions": 4889,
+      "contact_steps": 55,
+      "peak_contact_load": 3.0954323514186495,
+      "mechanical_substeps": 18424,
+      "contact_substeps": 55,
+      "rejected_steps": 0,
+      "self_overlap": null,
+      "staging_length": 0.725,
+      "stiffness": 35.0,
+      "damping": 0.08,
+      "memory_model": "three-factor synaptic corridor memory",
+      "eligibility_states": 40,
+      "plastic_synapses": 40,
+      "action_neurons": 5,
+      "action_spikes": 146,
+      "transaction_sequencer": "timed event windows",
+      "pending_tags": 0,
+      "error": null
+    }
+  ]
+}

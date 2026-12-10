@@ -20,4 +20,4 @@ python maze_gui.py --port 3001
 
 Open [http://127.0.0.1:3001](http://127.0.0.1:3001) in your browser. Press Ctrl+C in the terminal to stop the server.
 
-For instructions on using the simulator and details of its implementation, see [Documentation.pdf](Documentation.pdf).
+For instructions on using the simulator, see [Documentation.pdf](Documentation.pdf), which describes the earlier V5A version. For the Level III navigation changes and implementation details, see [Level III notes](LEVEL3_NOTES.md).

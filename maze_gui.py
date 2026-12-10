@@ -20,6 +20,7 @@ from locomotion_v1 import CORRIDOR_R, JUNCTION_R, TAUC, L, BODY_RADIUS
 from maze_generation import generate_maze, MAZE_SIZES
 from snake_maze_v4 import ContinuousSimulation, WallCollision
 from snake_maze_v5a import ContactSimulation
+from snake_maze_synaptic import SynapticContactSimulation, SynapticIdealSimulation
 from contact_mechanics import stage_entrance
 
 
@@ -135,11 +136,33 @@ def signal_data(sim):
             if next_start > end + idle_duration:
                 idle_times = np.r_[idle_times, next_start - end]
             time_chunks.extend([start + trace[:, 0], end + idle_times])
-            activity_chunks.extend([trace[:, 5:10], np.exp(-idle_times[:, None] / TAUC) * trace[-1, 5:10]])
+            activity_chunks.extend([trace[:, 5:10], np.exp(-idle_times[:, None] / (.05 if hasattr(sim.net,'plasticity_trace') else TAUC)) * trace[-1, 5:10]])
         times = np.r_[0., np.concatenate(time_chunks)]
         activity = np.vstack([np.zeros((1, 5)), *activity_chunks])
         for column, port in enumerate(('North', 'East', 'South', 'West', 'Return')):
             add(f'network_{port.lower()}', f'{port} activation', '', times, activity[:, column])
+    if getattr(sim.net, 'plasticity_trace', None):
+        nsites=sim.net.n*4
+        parts=[]; ticks=[]
+        for k,(d,tr) in enumerate(zip(sim.net.decisions,sim.net.plasticity_trace)):
+            ticks.append(d['t']+tr[:,0]);parts.append(tr)
+            end=d['t']+tr[-1,0];next_start=sim.net.decisions[k+1]['t'] if k+1<len(sim.net.decisions) else sim.t
+            if next_start>end+1e-8:
+                sample=tr[-1].copy();sample[1:3]=0.;sample[-5:]=0.
+                sample[3:3+nsites]=np.sign(sample[3:3+nsites])
+                ticks.append(np.array([min(end+.32,next_start),next_start]));parts.append(np.stack([sample,sample]))
+        times=np.concatenate(ticks);data=np.vstack(parts)
+        # Travel hold samples represent autonomous settling in stable regions, not extra integrated samples.
+        for col,key,label in [(1,'memory_confirm','Broadcast confirmation'),(2,'memory_clear','Broadcast clearance')]:
+            add(key,label,'',times,data[:,col])
+        add('memory_pending','Eligible synapses','count',times,(data[:,3:3+nsites]>.5).sum(axis=1))
+        for a,name in enumerate(sim.net.names):
+            for p,port in enumerate(('N','E','S','W')):
+                i=4*a+p
+                add(f'tag_{a}_{p}',f'{name}:{port} eligibility','',times,data[:,3+i])
+                add(f'mem_{a}_{p}',f'{name}:{port} inhibitory conductance','normalized',times,data[:,3+nsites+i])
+        for p,port in enumerate(('N','E','S','W','Fallback')):
+            add(f'action_v_{p}',f'{port} action neuron voltage','',times,data[:,3+2*nsites+p])
     return signals, voltage_times
 
 
@@ -161,6 +184,9 @@ def run_data(sim, error):
         'corridorWidth': sim.maze.corridor_width,
         'stopOnContact': sim.stop_on_contact,
         'error': error,
+        'memoryModel': 'three-factor synaptic corridor memory',
+        'actionSpikes': len(getattr(sim.net,'action_spikes',[])),
+        'pendingTags': int((sim.net.e>.5).sum()) if hasattr(sim.net,'e') else None,
         'frames': [
             {
                 't': round(frame['t'], 4),
@@ -183,15 +209,16 @@ def source_archive():
     sources = (
         'locomotion_v1.py', 'snake_maze_v2.py', 'snake_maze_v3.py', 'snake_maze_v4.py',
         'neural_hco.py', 'verify_v4.py', 'render_v4.py', 'maze_generation.py', 'maze_gui.py',
-        'README.md', 'requirements.txt', 'test_geometry_options.py',
+        'README.md', 'Documentation.pdf', 'LEVEL3_NOTES.md', 'requirements.txt', 'test_geometry_options.py',
         'contact_mechanics.py', 'snake_maze_v5a.py', 'test_v5a.py', 'v5a_results.json',
+        'synaptic_navigation.py', 'snake_maze_synaptic.py', 'test_synaptic_snake.py', 'synaptic_results.json', 'make_synaptic_figures.py', 'api_verification.json',
     )
     files = [ROOT / name for name in sources]
     files.extend(WEB / name for name, _ in ASSETS.values())
     with BytesIO() as data:
         with ZipFile(data, 'w', compression=ZIP_DEFLATED) as archive:
             for path in sorted(files):
-                archive.write(path, Path('snake_maze_v5a') / path.relative_to(ROOT))
+                archive.write(path, Path('snake_maze_level3') / path.relative_to(ROOT))
         return data.getvalue()
 
 
@@ -229,9 +256,9 @@ class RunJobs:
         try:
             maze=generate_maze(seed,size,corridor_width)
             if contact_enabled:
-                sim=ContactSimulation(maze=maze,n_joints=n_joints,stop_on_contact=stop_on_contact,stiffness=stiffness,damping=damping)
+                sim=SynapticContactSimulation(maze=maze,n_joints=n_joints,stop_on_contact=stop_on_contact,stiffness=stiffness,damping=damping)
             else:
-                sim=ContinuousSimulation(maze=stage_entrance(maze,n_joints),n_joints=n_joints,stop_on_contact=stop_on_contact)
+                sim=SynapticIdealSimulation(maze=stage_entrance(maze,n_joints),n_joints=n_joints,stop_on_contact=stop_on_contact)
             error = None
             try:
                 sim.run(on_progress=progress)
@@ -291,7 +318,7 @@ class AppHandler(BaseHTTPRequestHandler):
             self.send_content(HTTPStatus.OK, (WEB / name).read_bytes(), content_type)
             return
         if url.path == '/download':
-            self.send_content(HTTPStatus.OK, source_archive(), 'application/zip', 'snake_maze_v5a_gui.zip')
+            self.send_content(HTTPStatus.OK, source_archive(), 'application/zip', 'snake_maze_level3_gui.zip')
             return
         if url.path == '/api/maze':
             query = parse_qs(url.query, keep_blank_values=True)

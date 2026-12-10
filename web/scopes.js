@@ -29,6 +29,9 @@ const signalGroups = {
     voltage_4_right: ["Joint 4 right neuron voltage", ""],
   },
   "Navigation": {
+    memory_confirm: ["Broadcast confirmation", ""],
+    memory_clear: ["Broadcast clearance", ""],
+    memory_pending: ["Eligible synapses", "count"],
     network_north: ["North activation", ""],
     network_east: ["East activation", ""],
     network_south: ["South activation", ""],
@@ -84,10 +87,13 @@ function addOptions(select, signals, selected, jointCount=4) {
     if (optgroup.children.length) select.append(optgroup);
   }
   const extra = Object.entries(signals || {}).filter(([id]) => !Object.hasOwn(signalCatalog, id));
-  if (extra.length) {
+  const groups = [["Synaptic eligibility", /^tag_/], ["Persistent conductance", /^mem_/], ["Action neuron voltages", /^action_v_/], ["More signals", /^(?!tag_|mem_|action_v_)/]];
+  for (const [label, pattern] of groups) {
+    const entries = extra.filter(([id]) => pattern.test(id));
+    if (!entries.length) continue;
     const optgroup = document.createElement("optgroup");
-    optgroup.label = "More signals";
-    for (const [id, signal] of extra) optgroup.append(new Option(signal.label || id, id));
+    optgroup.label = label;
+    for (const [id, signal] of entries) optgroup.append(new Option(signal.label || id, id));
     select.append(optgroup);
   }
   if ([...select.options].some(option => option.value === selected)) {

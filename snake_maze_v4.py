@@ -78,7 +78,7 @@ class ContinuousSimulation(SpikingSimulation):
         for _ in range(2*len(self.maze.edges)+2):
             avail,goal=self.maze.sense(self.current);t0=self.t;pos0=self.snake.z[:2].copy();neural0=self.snake.hco.t;last=[0.]
             def cb(elapsed,stage):
-                self.mode=['Capture','Write memory','Compete','Store command','Launch'][stage]
+                self.mode=(['Capture / incoming tag','Confirm / clear','Spiking competition','Store mode','Launch'] if hasattr(self.net,'plasticity_trace') else ['Capture','Write memory','Compete','Store command','Launch'])[stage]
                 self.advance_plant(elapsed-last[0],True);last[0]=elapsed
                 self.record(stage==4)
             out,mode,elapsed=self.net.cycle(self.current,avail,self.incoming,goal,t0,cb)
